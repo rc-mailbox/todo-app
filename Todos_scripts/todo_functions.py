@@ -2,7 +2,7 @@
 # New addition: Default arguments inside functions
     # Default argument should be listed after non-default inside function()
 
-print("Hi. Welcome to todos app!")
+print("Hey there. Welcome to todos app!")
 
 # from todo_files import get_todos, write_todos. Then functions.write_todos has to be stripped from functions
 
